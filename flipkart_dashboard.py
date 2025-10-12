@@ -372,4 +372,5 @@ st.sidebar.subheader("ℹ️ About")
 st.sidebar.info(
     "This dashboard provides comprehensive analytics for Flipkart sales performance, "
     "tracking key metrics across different product categories and time periods."
+
 )
